@@ -20,3 +20,5 @@ A real-time audio visualizer using the Web Audio API and Canvas, built with pure
 ## Usage
 
 Open `index.html` in any modern browser. Click "Load Audio" to select an audio file, then enjoy the visualizations. No build tools or dependencies required.
+
+<sub><sup>Originally developed and tested locally during learning. Later organized and pushed to GitHub for portfolio visibility.</sup></sub>
